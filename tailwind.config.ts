@@ -62,6 +62,9 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // EMS Nexus Custom Colors
+        "ems-dark-blue": "hsl(var(--ems-dark-blue))",
+        "ems-gold": "hsl(var(--ems-gold))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -89,6 +92,10 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+      },
+      fontFamily: {
+        sans: ['"Open Sans"', 'sans-serif'], // Using Open Sans as primary sans-serif
+        serif: ['"Poppins"', 'serif'], // Using Poppins as primary serif
       },
     },
   },
